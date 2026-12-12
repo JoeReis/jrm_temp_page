@@ -1,0 +1,111 @@
+# Practical Data Media — Complete Site Guide
+
+## Canonical source
+
+Website: https://practicaldata.media/
+Canonical URL: https://practicaldata.media/
+Publisher: Practical Data Media
+Mission: Practical, experienced perspectives on data and the decisions behind it.
+Tagline: Fundamentals over hype.
+
+## Organization
+
+Practical Data Media is an independent publisher founded by Joe Reis. It publishes books by people who have done the work and develops courses and workshops. The publisher focuses on data engineering, modeling, architecture, governance, AI, the decisions behind data systems, and the people responsible for making them work.
+
+Its publishing philosophy is that tools can help build something but cannot determine whether the right thing is being built. That requires judgment, understanding the problem, asking better questions, and understanding tradeoffs.
+
+Joe Reis founded Practical Data Media to help experienced people bring important books to readers and publish work that remains useful beyond the current technology cycle.
+
+## Authors
+
+### Joe Reis
+
+Joe Reis is the founder of Practical Data Media and the author of Mixed Model Arts. He is also co-author of Fundamentals of Data Engineering and a longtime data practitioner and educator.
+
+Writing: https://joereis.substack.com/
+Practical Data Modeling: https://practicaldatamodeling.substack.com/
+
+### Winfried Adalbert Etzel
+
+Winfried Adalbert Etzel writes about data governance, accountability, and how organizations work with data.
+
+Writing: https://winfriedadalbertetzel.substack.com/
+
+## Book catalog
+
+### Mixed Model Arts
+
+Title: Mixed Model Arts
+Subtitle: The Building Blocks of Cross-Disciplinary Data Modeling
+Author: Joe Reis
+Format: Book 1; foreword by Bill Inmon
+Availability: Available now
+Publisher: Practical Data Media
+Description: Joe Reis brings different approaches to data modeling into one book, showing how they relate and when to use them.
+Book website: https://mixedmodelarts.com/
+Cover image: https://practicaldata.media/assets/mixed-model-arts.webp
+
+### Data Governance in the Wild
+
+Title: Data Governance in the Wild
+Subtitle: Distributed Data Landscapes, Autonomous AI, Human Accountability
+Author: Winfried Adalbert Etzel
+Availability: Available now
+Publisher: Practical Data Media
+Description: In Data Governance in the Wild, Winfried Adalbert Etzel returns to first principles. What must governance accomplish when no person, team, or platform can see the whole system?
+Amazon: https://link.amazon/B01tmP5SA
+Cover image: https://practicaldata.media/assets/Data_Governance_in_the_Wild_Ebook_Cover.jpg
+
+## Topics covered
+
+- Data engineering
+- Data modeling
+- Data architecture
+- Data governance
+- Artificial intelligence
+- Semantics
+- Accountability
+- Human judgment
+- Organizational and distributed data landscapes
+- Autonomous AI systems
+- Tradeoffs and decision-making
+
+## Elsewhere
+
+- Practical Data Modeling Substack: https://practicaldatamodeling.substack.com/
+- The Joe Reis Show podcast: https://podcasts.apple.com/us/podcast/the-joe-reis-show/id1676305617
+- Winfried Adalbert Etzel Substack: https://winfriedadalbertetzel.substack.com/
+- Fundamentals of Data Engineering, by Joe Reis and Matt Housley, published by O'Reilly Media: https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/
+
+## Book proposals
+
+Practical Data Media is interested in original books on data, architecture, modeling, governance, and AI. Proposal guidance: describe the intended audience, what readers will learn, what existing books leave unanswered, include a chapter outline and relevant experience, and provide a writing sample if available.
+
+The publisher works with authors as books are developed and does not accept complete or nearly finished manuscripts.
+
+Proposal form: https://forms.gle/8eqnfxzNjoAT2Thw6
+
+## Business inquiries
+
+The site invites inquiries about:
+
+- Bulk books
+- Team learning
+- Future workshops
+- Translation and distribution
+- Other publishing or educational work
+
+Business inquiry form: https://forms.gle/FYoH5bHtyUDJnj6D7
+
+## Error reports
+
+For errata or errors in Practical Data Media books:
+
+https://forms.gle/wvrFxJ2jiDjB44FE7
+
+## Machine-readable resources
+
+- Sitemap: https://practicaldata.media/sitemap.xml
+- LLM summary: https://practicaldata.media/llms.txt
+- LLM full guide: https://practicaldata.media/llms-full.txt
+- Robots: https://practicaldata.media/robots.txt

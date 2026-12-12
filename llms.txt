@@ -1,0 +1,24 @@
+# Practical Data Media
+
+> Independent publishing and education founded by Joe Reis. Practical Data Media publishes books and develops courses and workshops focused on data engineering, modeling, architecture, governance, and AI, emphasizing judgment and fundamentals over hype.
+
+## Key pages
+
+- [Homepage](https://practicaldata.media/): Publisher overview, catalog, authors, proposal information, and contact options.
+- [Mixed Model Arts](https://mixedmodelarts.com/): Full book site for Joe Reis's available book.
+- [Data Governance in the Wild](https://link.amazon/B01tmP5SA): Amazon purchase link.
+- [Book proposal form](https://forms.gle/8eqnfxzNjoAT2Thw6): Submit an original book proposal.
+- [Business inquiry form](https://forms.gle/FYoH5bHtyUDJnj6D7): Inquiries about bulk books, team learning, translations, distribution, and workshops.
+
+## Complete content
+
+- [Plain-text site guide](https://practicaldata.media/llms-full.txt): Detailed, LLM-friendly description of the publisher, people, books, topics, and links.
+
+## About
+
+- Canonical domain: https://practicaldata.media/
+- Publisher: Practical Data Media
+- Founder: Joe Reis
+- Authors published or represented on the homepage: Joe Reis and Winfried Adalbert Etzel
+- Available books: Mixed Model Arts; Data Governance in the Wild
+- Core topics: data engineering, data modeling, architecture, data governance, AI, semantics, accountability, and human judgment
