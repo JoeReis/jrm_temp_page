@@ -31,6 +31,9 @@
   <meta name="twitter:description" content="Independent publishing and education founded by Joe Reis. Practical books on data modeling, engineering, architecture, governance, and AI. Fundamentals over hype.">
   <meta name="twitter:image" content="https://practicaldata.media/assets/social-card.jpg">
   <meta name="twitter:image:alt" content="Practical Data Media. Fundamentals over hype. Independent publishing and education, founded by Joe Reis.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Practical Data Media">
+  <link rel="llms.txt" href="/llms.txt">
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/favicon.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
@@ -74,6 +77,61 @@
         "inLanguage": "en-US",
         "isPartOf": { "@id": "https://practicaldata.media/#website" },
         "mainEntity": { "@id": "https://practicaldata.media/#organization" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://practicaldata.media/#joe-reis",
+        "name": "Joe Reis",
+        "jobTitle": "Founder and Author",
+        "affiliation": { "@id": "https://practicaldata.media/#organization" },
+        "sameAs": [
+          "https://joereis.substack.com/",
+          "https://practicaldatamodeling.substack.com/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://practicaldata.media/#winfried-adalbert-etzel",
+        "name": "Winfried Adalbert Etzel",
+        "jobTitle": "Author",
+        "affiliation": { "@id": "https://practicaldata.media/#organization" },
+        "sameAs": "https://winfriedadalbertetzel.substack.com/"
+      },
+      {
+        "@type": "Book",
+        "@id": "https://practicaldata.media/#mixed-model-arts",
+        "name": "Mixed Model Arts",
+        "alternateName": "The Building Blocks of Cross-Disciplinary Data Modeling",
+        "author": { "@id": "https://practicaldata.media/#joe-reis" },
+        "publisher": { "@id": "https://practicaldata.media/#organization" },
+        "inLanguage": "en-US",
+        "bookFormat": "https://schema.org/Paperback",
+        "image": "https://practicaldata.media/assets/mixed-model-arts.webp",
+        "url": "https://mixedmodelarts.com/",
+        "description": "Joe Reis brings different approaches to data modeling into one book, showing how they relate and when to use them.",
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "url": "https://mixedmodelarts.com/"
+        }
+      },
+      {
+        "@type": "Book",
+        "@id": "https://practicaldata.media/#data-governance-in-the-wild",
+        "name": "Data Governance in the Wild",
+        "alternateName": "Distributed Data Landscapes, Autonomous AI, Human Accountability",
+        "author": { "@id": "https://practicaldata.media/#winfried-adalbert-etzel" },
+        "publisher": { "@id": "https://practicaldata.media/#organization" },
+        "inLanguage": "en-US",
+        "bookFormat": "https://schema.org/EBook",
+        "image": "https://practicaldata.media/assets/Data_Governance_in_the_Wild_Ebook_Cover.jpg",
+        "url": "https://link.amazon/B01tmP5SA",
+        "description": "In Data Governance in the Wild, Winfried Adalbert Etzel returns to first principles. What must governance accomplish when no person, team, or platform can see the whole system?",
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "url": "https://link.amazon/B01tmP5SA"
+        }
       }
     ]
   }
@@ -115,22 +173,30 @@
 
   <section id="catalog" class="catalog section" aria-labelledby="catalog-title">
     <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">02 / BOOKS & LEARNING</p><h2 id="catalog-title">Our books<br>&amp; <em>what’s next.</em></h2></div><p class="head-note">Mixed Model Arts is available now.</p></div>
+      <div class="section-head"><div><p class="eyebrow">02 / BOOKS &amp; LEARNING</p><h2 id="catalog-title">Our books<br>&amp; <em>what’s next.</em></h2></div><p class="head-note">Mixed Model Arts and Data Governance in the Wild are available now.</p></div>
       <article class="featured-book" aria-labelledby="book-title">
         <div class="product-image"><img src="assets/mixed-model-arts.webp" alt="Mixed Model Arts book cover" loading="lazy" width="814" height="1085"><span class="badge">AVAILABLE NOW</span></div>
         <div class="product-copy">
           <p class="eyebrow">BOOK / DATA MODELING</p><h3 id="book-title">Mixed Model Arts</h3><p class="subtitle">The Building Blocks of Cross-Disciplinary Data Modeling</p><p class="byline">Joe Reis · Book 1 · Foreword by Bill Inmon</p>
           <p>Joe Reis brings different approaches to data modeling into one book, showing how they relate and when to use them.</p>
           <div class="product-links"><a class="button" href="https://mixedmodelarts.com/" target="_blank" rel="noopener noreferrer">Explore Mixed Model Arts <span aria-hidden="true">↗</span></a></div>
-          <div class="digital-note"><h4>Errata & error submissions</h4><p>Spotted a typo or an error? Help us improve our books. <a href="https://forms.gle/wvrFxJ2jiDjB44FE7" target="_blank" rel="noopener noreferrer">Report an error ↗</a></p></div>
+          <div class="digital-note"><h4>Errata &amp; error submissions</h4><p>Spotted a typo or an error? Help us improve our books. <a href="https://forms.gle/wvrFxJ2jiDjB44FE7" target="_blank" rel="noopener noreferrer">Report an error ↗</a></p></div>
+        </div>
+      </article>
+      <article class="featured-book" aria-labelledby="governance-book-title">
+        <div class="product-image"><img src="assets/Data_Governance_in_the_Wild_Ebook_Cover.jpg" alt="Data Governance in the Wild book cover" loading="lazy" width="3000" height="4500"><span class="badge">AVAILABLE NOW</span></div>
+        <div class="product-copy">
+          <p class="eyebrow">BOOK / DATA GOVERNANCE</p><h3 id="governance-book-title">Data Governance in the Wild</h3><p class="subtitle">Distributed Data Landscapes, Autonomous AI, Human Accountability</p><p class="byline">Winfried Adalbert Etzel</p>
+          <p>In <em>Data Governance in the Wild</em>, Winfried Adalbert Etzel returns to first principles. What must governance accomplish when no person, team, or platform can see the whole system?</p>
+          <div class="product-links"><a class="button" href="https://link.amazon/B01tmP5SA" target="_blank" rel="noopener noreferrer">Buy on Amazon <span aria-hidden="true">↗</span></a></div>
         </div>
       </article>
       <div class="upcoming">
         <div><p class="eyebrow">WHAT’S NEXT</p><h3>In development.</h3></div>
-        <div><h4>New books</h4><p>More titles are in development, including work from Winfried Adalbert Etzel. We’ll share details as they’re ready.</p><a class="text-link" href="#authors">Meet our authors ↓</a></div>
-        <div><h4>Courses & workshops</h4><p>We’re developing courses and workshops. They’re not open for enrollment yet.</p><a class="text-link" href="#updates">Get updates ↓</a></div>
+        <div><h4>New books</h4><p>More titles are in development. We’ll share details as they’re ready.</p><a class="text-link" href="#authors">Meet our authors ↓</a></div>
+        <div><h4>Courses &amp; workshops</h4><p>We’re developing courses and workshops. They’re not open for enrollment yet.</p><a class="text-link" href="#updates">Get updates ↓</a></div>
       </div>
-      <div class="elsewhere"><p class="eyebrow">ALSO BY OUR FOUNDER / PUBLISHED BY O’REILLY MEDIA</p><div><span><b>Fundamentals of Data Engineering</b><small>Joe Reis & Matt Housley</small></span><a class="text-link" href="https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/" target="_blank" rel="noopener noreferrer">Explore the book ↗</a></div></div>
+      <div class="elsewhere"><p class="eyebrow">ALSO BY OUR FOUNDER / PUBLISHED BY O’REILLY MEDIA</p><div><span><b>Fundamentals of Data Engineering</b><small>Joe Reis &amp; Matt Housley</small></span><a class="text-link" href="https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/" target="_blank" rel="noopener noreferrer">Explore the book ↗</a></div></div>
     </div>
   </section>
 
@@ -138,7 +204,7 @@
     <div class="section-head"><div><p class="eyebrow">03 / AUTHORS</p><h2 id="authors-title">Meet<br><em>our authors.</em></h2></div></div>
     <div class="authors">
       <article class="author"><img src="assets/joe.webp" alt="Joe Reis" width="768" height="512" loading="lazy"><div><p class="eyebrow">FOUNDER / AUTHOR</p><h3>Joe Reis</h3><p>Author of Mixed Model Arts, co-author of Fundamentals of Data Engineering, educator, and longtime data practitioner.</p><a class="text-link" href="https://joereis.substack.com/" target="_blank" rel="noopener noreferrer">Read Joe’s writing ↗</a></div></article>
-      <article class="author"><img src="assets/winfried.webp" alt="Winfried Adalbert Etzel" width="480" height="480" loading="lazy"><div><p class="eyebrow">AUTHOR</p><h3>Winfried Adalbert Etzel</h3><p>Writes about data governance, accountability, and how organizations work with data. A new book is in development.</p><a class="text-link" href="https://winfriedadalbertetzel.substack.com/" target="_blank" rel="noopener noreferrer">Read Winfried’s writing ↗</a></div></article>
+      <article class="author"><img src="assets/winfried.webp" alt="Winfried Adalbert Etzel" width="480" height="480" loading="lazy"><div><p class="eyebrow">AUTHOR</p><h3>Winfried Adalbert Etzel</h3><p>Writes about data governance, accountability, and how organizations work with data. Author of <em>Data Governance in the Wild</em>.</p><a class="text-link" href="https://winfriedadalbertetzel.substack.com/" target="_blank" rel="noopener noreferrer">Read Winfried’s writing ↗</a></div></article>
     </div>
   </section>
 
